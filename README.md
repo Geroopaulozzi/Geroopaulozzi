@@ -1,6 +1,6 @@
 # Hi, I'm Gerónimo 👋
 
-Computer Engineering student at the University of Buenos Aires (UBA), close to graduating. I enjoy distributed systems and concurrency.
+Computer Engineering student at the University of Buenos Aires (UBA), close to graduating.
 
 ## Currently
 
