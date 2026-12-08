@@ -1,6 +1,6 @@
 # Hi, I'm Gerónimo 👋
 
-Computer Engineering student at the University of Buenos Aires (UBA), close to graduating.
+Computer Engineering student at the University of Buenos Aires (UBA).
 
 ## Currently
 
