@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Gerónimo 👋
 
-<!--
-**Geroopaulozzi/Geroopaulozzi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at the University of Buenos Aires (UBA), close to graduating. I enjoy distributed systems and concurrency.
 
-Here are some ideas to get you started:
+## Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Contributing to **Cifra**, a private AI agent orchestration platform with cryptographic verification and access control
+
+## Featured projects
+
+- **[Distributed transaction pipeline](https://github.com/TaniaFrieden/TP1_Distribuidos)** (Python, RabbitMQ, Docker): fault-tolerant processing of up to 53M transactions with replicated workers. *Team project.*
+- **RustiDocs** (Rust): a Redis Cluster built from scratch, with replication and automatic failover, powering a real-time collaborative document editor. *Team project, private repo.*
+- **Distributed fuel sales system** (Rust, Actix, TCP): actor-based system with sharding, master/replica roles and offline buffering. *Concurrent Programming team project, private repo.*
+
+## Other university work
+
+- **Distributed Systems** (Python): [message-oriented middleware](https://github.com/Geroopaulozzi/tp-mom) and [process coordination](https://github.com/Geroopaulozzi/tp-coordinacion)
+- **[AlgoRoma](https://github.com/PabloGCH/tp2-algo3)** (Java): a game built as a team for Algorithms and Programming III
+- **Forth interpreter** (Rust), private repo
+- **Data Science** (Python notebooks): data analysis and ensemble models, private repo
+- **Software Engineering II** (JavaScript): booking system, private repo
+
+## Tech
+
+Rust · Python · Java · C · SQL · Docker · RabbitMQ · Redis · Git · Linux
