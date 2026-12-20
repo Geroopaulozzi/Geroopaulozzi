@@ -1,25 +1,23 @@
 # Hi, I'm Gerónimo 👋
 
-Computer Engineering student at the University of Buenos Aires (UBA).
+**Python backend & data developer**. Computer Engineering at the University of Buenos Aires (UBA): thesis approved, one final exam left.
 
-## Currently
+I build distributed backends and data pipelines with Python, FastAPI, PostgreSQL, RabbitMQ, Docker, and Kubernetes, and I like systems that keep working when things fail. Before this, I worked in cyber risk and IT audit at PwC, testing controls on SAP, Workday, and Active Directory for multinational clients.
 
-- Contributing to **Cifra**, a private AI agent orchestration platform with cryptographic verification and access control
+📍 Buenos Aires, Argentina · open to remote roles · [LinkedIn](https://www.linkedin.com/in/geronimo-paulozzi-molina)
 
 ## Featured projects
 
-- **[Distributed transaction pipeline](https://github.com/TaniaFrieden/TP1_Distribuidos)** (Python, RabbitMQ, Docker): fault-tolerant processing of up to 53M transactions with replicated workers. *Team project.*
-- **RustiDocs** (Rust): a Redis Cluster built from scratch, with replication and automatic failover, powering a real-time collaborative document editor. *Team project, private repo.*
-- **Distributed fuel sales system** (Rust, Actix, TCP): actor-based system with sharding, master/replica roles and offline buffering. *Concurrent Programming team project, private repo.*
-- **[Room booking system](https://github.com/Geroopaulozzi/TP-IS2)** (Python, FastAPI, React): planned in 4 sprints, with CI and at least 80% test coverage ([sprint plan](https://geroopaulozzi.github.io/TP-IS2/planificacion.html)). *Software Engineering II team project.*
-
-## Other university work
-
-- **Distributed Systems** (Python): [message-oriented middleware](https://github.com/Geroopaulozzi/tp-mom) and [process coordination](https://github.com/Geroopaulozzi/tp-coordinacion)
-- **[AlgoRoma](https://github.com/PabloGCH/tp2-algo3)** (Java): a game built as a team for Algorithms and Programming III
-- **Forth interpreter** (Rust), private repo
-- **Data Science** (Python notebooks): data analysis and ensemble models, private repo
+- **[Cifra](https://github.com/Geroopaulozzi/cifra)**: secure, fault-tolerant AI agent orchestration platform (thesis, team of 4). Python microservices, RabbitMQ, PostgreSQL, Kubernetes, signed messages, and a hash-chained audit log. **[Interactive architecture ▶](https://geroopaulozzi.github.io/cifra/)**
+- **[RustiDocs](https://github.com/Geroopaulozzi/rustidocs)**: a Redis Cluster built from scratch in Rust (sharding, replication, failover, Pub/Sub), powering a real-time collaborative editor.
+- **[Data science projects](https://github.com/Geroopaulozzi/data-science-projects)**: hotel cancellation prediction (**13th of 100 teams, 90.21% F1**) and NLP sentiment analysis, with scikit-learn, XGBoost, and Keras.
+- **[Distributed fuel payments](https://github.com/Geroopaulozzi/distributed-fuel-payments)**: actor-based system in Rust (Actix, Tokio) with sharding, replication, and bully leader election.
+- **[Room booking system](https://github.com/Geroopaulozzi/TP-IS2)**: FastAPI and React app, built in 4 Scrum sprints with CI and at least 80% test coverage.
+- **[Distributed transaction pipeline](https://github.com/TaniaFrieden/TP1_Distribuidos)**: fault-tolerant processing of up to 53M banking transactions with RabbitMQ and Docker.
 
 ## Tech
 
-Rust · Python · Java · C · SQL · Docker · RabbitMQ · Redis · Git · Linux
+- **Backend:** Python · FastAPI · REST APIs · RabbitMQ · PostgreSQL · Redis
+- **Data:** pandas · scikit-learn · XGBoost · SQL · Power BI · Jupyter
+- **Infra:** Docker · Kubernetes · GitHub Actions · Linux · Git
+- **Languages:** Python · Rust · Java · JavaScript · C · SQL
