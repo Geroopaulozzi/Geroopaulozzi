@@ -1,10 +1,10 @@
 # Hi, I'm Gerónimo 👋
 
-**Python backend & data developer**. Computer Engineering at the University of Buenos Aires (UBA): thesis approved, one final exam left.
+**Python backend & data developer**. Computer Engineering at the University of Buenos Aires (UBA): thesis approved.
 
 I build distributed backends and data pipelines with Python, FastAPI, PostgreSQL, RabbitMQ, Docker, and Kubernetes, and I like systems that keep working when things fail. Before this, I worked in cyber risk and IT audit at PwC, testing controls on SAP, Workday, and Active Directory for multinational clients.
 
-📍 Buenos Aires, Argentina · open to remote roles · [LinkedIn](https://www.linkedin.com/in/geronimo-paulozzi-molina)
+📍 Buenos Aires, Argentina
 
 ## Featured projects
 
